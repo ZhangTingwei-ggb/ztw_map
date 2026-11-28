@@ -1,0 +1,19 @@
+# Python virtual env and caches
+.venv/
+__pycache__/
+*.py[cod]
+
+# Large OSM source data and build outputs
+data/*.pbf
+build/
+
+# Connect IQ intermediate/binary artifacts
+*.prg
+*.iq
+*.debug.xml
+widget/gen/
+widget/bin/
+
+# OS / editor
+.DS_Store
+Thumbs.db

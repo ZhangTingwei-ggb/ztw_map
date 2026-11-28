@@ -1,0 +1,29 @@
+﻿<?xml version="1.0"?>
+<iq:manifest xmlns:iq="http://www.garmin.com/xml/connectiq" version="3">
+    <iq:application
+        id="08f52201bb3547cdb458e519d7bbda21"
+        type="widget"
+        name="@Strings.AppName"
+        entry="AmapApp"
+        launcherIcon="@Drawables.LauncherIcon"
+        minApiLevel="4.0.0">
+
+        <!-- Phase 0 targets a single device. Add products only after the
+             memory/resource limits have been verified for each model. -->
+        <iq:products>
+            <iq:product id="fr265s"/>
+        </iq:products>
+
+        <!-- Required by Position.enableLocationEvents() / Position.getInfo(). -->
+        <iq:permissions>
+            <iq:uses-permission id="Positioning"/>
+        </iq:permissions>
+
+        <iq:languages>
+            <iq:language>eng</iq:language>
+        </iq:languages>
+
+        <iq:barrels/>
+    </iq:application>
+</iq:manifest>
+

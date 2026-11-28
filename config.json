@@ -1,0 +1,30 @@
+{
+  "city": "Guangzhou",
+  "pbf": "D:/ztw_map/data/guangdong-261127.osm.pbf",
+  "center": [23.1291, 113.2644],
+  "zoom_layers": [
+    { "zoom": 12, "bbox": [112.95, 22.85, 113.75, 23.60], "name": "whole metro area" },
+    { "zoom": 14, "bbox": [113.10, 23.00, 113.45, 23.30], "name": "urban core / running area" },
+    { "zoom": 15, "bbox": [113.19, 23.01, 113.37, 23.19], "name": "mid detail (~1 km per tile)" },
+    { "zoom": 16, "bbox": [113.19, 23.01, 113.37, 23.19], "name": "fine detail (~500 m per tile)" }
+  ],
+  "palette": [
+    "F7F4EC",
+    "B9DCEA",
+    "7FBBD6",
+    "B7DFAE",
+    "D9E8CF",
+    "E8DCC8",
+    "D6C6A8",
+    "FFFFFF",
+    "F2E4C8",
+    "F2B24C",
+    "E2725B",
+    "9A9A9A",
+    "5A5A5A",
+    "F5C6A5",
+    "C8E0C8",
+    "FFD966"
+  ],
+  "attribution": "© OpenStreetMap contributors"
+}
